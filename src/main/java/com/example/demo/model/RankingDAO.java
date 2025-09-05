@@ -14,22 +14,17 @@ import com.example.demo.repository.PlayLogEntityCrudRepository;
 import com.example.demo.repository.UserEntityCrudRepository;
 
 @Component
-public class Ranking {
-	private UserDTO user;
+public class RankingDAO {
 	
 	@Autowired
 	private UserEntityCrudRepository uRe; 
 	@Autowired
 	private PlayLogEntityCrudRepository pRe;  
 	
-	public Ranking() {
+	public RankingDAO() {
 		
 	}
-	
-	public Ranking(UserDTO user) {
-		this.user = user;
-	}
-	
+
 	public List<UserDTO> getRanking() {
 		List<UserDTO> uDList = new ArrayList<>();
 		List<User> uList;

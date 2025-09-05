@@ -1,17 +1,20 @@
 package com.example.demo.model;
 
+import org.springframework.stereotype.Service;
+
 import com.example.demo.dto.DealerDTO;
 import com.example.demo.dto.PlayerDTO;
 import com.example.demo.dto.UserDTO;
 
-public class Blackjack {
+@Service
+public class BlackjackDAO {
 	
 	private UserDTO uDto;
 	private Deck deck;
 	private PlayerDTO player;
 	private DealerDTO dealer;
 	
-	public Blackjack() {
+	public BlackjackDAO() {
 		
 	}
 	
@@ -43,7 +46,7 @@ public class Blackjack {
 	}
 	
 	public PlayerDTO[] stand() {
-		this.dealer.draw(this.deck.pull());
+		//this.dealer.draw(this.deck.pull());
 		PlayerDTO[] l = new PlayerDTO[2];
 		l[0] = this.player;
 		l[1] = this.dealer;

@@ -19,14 +19,14 @@ public class BlackjackController {
 	GameSystem gameSytem;
 
 	@GetMapping("login")
-	public String loginView() {
+	public String loginView(Model model) {
 		return "login";
 	}
 	
 	@PostMapping("login")
 	public String loginCheck(@RequestParam Integer id, @RequestParam String password) {
 		gameSytem.loginCheck(id,password);
-		return "mainPage";
+		return "redirect:mainPage";
 	}
 	
 	@GetMapping("signup")

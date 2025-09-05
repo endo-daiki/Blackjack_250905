@@ -4,7 +4,6 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-import com.example.demo.chapter3.used.Greet;
 import com.example.demo.repository.UserEntityCrudRepository;
 
 @SpringBootApplication
@@ -14,9 +13,7 @@ public class BlackjackApplication {
 		SpringApplication.run(BlackjackApplication.class, args).getBean(BlackjackApplication.class).execute();
 	}
 
-	
-	@Autowired
-	Greet greet;
+
 	@Autowired
 	UserEntityCrudRepository repository;
 	

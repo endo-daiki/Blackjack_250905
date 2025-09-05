@@ -3,11 +3,11 @@ package com.example.demo.model;
 import com.example.demo.dto.UserDTO;
 import com.example.demo.entity.User;
 
-public class UserAdmin {
+public class UserAdminDAO {
 	private User user;
 	private UserDTO uDto = new UserDTO();
 	
-	public UserAdmin(UserDTO uDto) {
+	public UserAdminDAO(UserDTO uDto) {
 		this.uDto = uDto;
 	}
 	

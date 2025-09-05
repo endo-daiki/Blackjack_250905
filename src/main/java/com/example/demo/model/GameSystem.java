@@ -13,18 +13,17 @@ import com.example.demo.dto.UserDTO;
 public class GameSystem {
 	private UserDTO uDto;
 //	@Autowired
-	private Blackjack bj;
+	private BlackjackDAO bj;
 //	@Autowired
-	private UserAdmin uAdmin;
+	private UserAdminDAO uAdmin;
 	@Autowired
-	private Ranking ranking;
+	private RankingDAO ranking;
 	
 	public GameSystem() {
 
 	}
 	
 	public void loginCheck(Integer id, String password) {
-		//user情報を確認し、this.uDtoにテーブルから取得したuser情報を格納する。
 		this.uDto = new UserDTO();
 	}
 	
